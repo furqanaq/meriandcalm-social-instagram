@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-05",
+ "reel": {
+  "slug": "reel-a-parkrun-at-nine",
+  "frames": [
+   {"kicker": "SATURDAY, 7:15AM", "title": "Parkrun at 9. Awake since 3.", "body": ""},
+   {"kicker": "THE PULL", "title": "Chase your time anyway.", "body": ""},
+   {"kicker": "OR", "title": "Stay in bed and feel bad all day.", "body": ""},
+   {"kicker": "INSTEAD", "title": "Run the check. Two minutes.", "body": ""},
+   {"kicker": "MODIFIED", "title": "Jog it. No watch.", "body": ""},
+   {"kicker": "GENTLE", "title": "Walk it. Or cheer from the finish.", "body": ""},
+   {"kicker": "REST", "title": "Coffee at home. Decision closed.", "body": ""},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Guide + printable decision card", "body": "Link in bio"}
+  ]
+ },
+ "carousel": {
+  "slug": "post-a-the-hour-you-didnt-train",
+  "kicker": "AFTER A REST DECISION",
+  "slides": [
+   {"title": "Chose rest? What to do with the hour", "body": "The time you planned to train is still yours."},
+   {"kicker": "FIRST", "title": "Don't fill it with guilt", "body": "Scrolling other people's workouts doesn't count as rest."},
+   {"kicker": "TRY", "title": "Eat breakfast sitting down", "body": "Slowly. Not standing at the counter."},
+   {"kicker": "TRY", "title": "Ten minutes of daylight", "body": "A doorstep, a window, a bench. No goal."},
+   {"kicker": "TRY", "title": "Lay out tomorrow's options", "body": "Shoes by the door. Nothing promised."},
+   {"kicker": "REMEMBER", "title": "The decision is already made", "body": "No need to reopen it at 11am."},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Rest that closes the decision", "body": "Guide + printable decision card.\n\nLink in bio."}
+  ]
+ },
+ "story": {
+  "slug": "saturday-proves-nothing",
+  "kicker": "SATURDAY",
+  "title": "Saturday doesn't have to prove anything.",
+  "body": "What would feel good to move today, if anything?"
+ }
+}
