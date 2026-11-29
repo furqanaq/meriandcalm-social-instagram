@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-06",
+ "reel": {
+  "slug": "reel-a-workout-video-queued",
+  "frames": [
+   {"kicker": "SUNDAY, 8AM", "title": "Workout video queued. Slept three hours.", "body": ""},
+   {"kicker": "THE PULL", "title": "Press play and grit your teeth.", "body": ""},
+   {"kicker": "OR", "title": "Close the laptop and feel guilty.", "body": ""},
+   {"kicker": "INSTEAD", "title": "Record the night. Ask what energy is here.", "body": ""},
+   {"kicker": "IF IT'S SOME", "title": "First ten minutes only. Stop cue set.", "body": ""},
+   {"kicker": "IF IT'S NONE", "title": "Planned rest. Laptop shut. Done.", "body": ""},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Guide + printable decision card", "body": "Link in bio"}
+  ]
+ },
+ "carousel": {
+  "slug": "post-a-stop-cues-you-can-notice",
+  "kicker": "SETTING A STOP CUE",
+  "slides": [
+   {"title": "Six stop cues you can actually notice", "body": "Decide one before you begin."},
+   {"kicker": "CUE 1", "title": "A time on the clock", "body": "\"I stop at 7:20, wherever I am.\""},
+   {"kicker": "CUE 2", "title": "A point on the route", "body": "\"I turn back at the bridge.\""},
+   {"kicker": "CUE 3", "title": "A set number", "body": "\"Two rounds, then I check again.\""},
+   {"kicker": "CUE 4", "title": "Breath you can't talk through", "body": "Ease off or stop there."},
+   {"kicker": "CUE 5", "title": "The moment it turns to forcing", "body": "Willing became gritting. That's the cue."},
+   {"kicker": "CUE 6", "title": "Clumsy or unsteady", "body": "Tripping or wobbling more than usual."},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Set the cue first, every time", "body": "Guide + printable decision card.\n\nLink in bio."}
+  ]
+ },
+ "story": {
+  "slug": "tired-weeks-teach",
+  "kicker": "SUNDAY",
+  "title": "Tired weeks still teach you something.",
+  "body": "What did this week teach you?"
+ }
+}
