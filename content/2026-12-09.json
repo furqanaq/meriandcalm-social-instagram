@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-09",
+ "reel": {
+  "slug": "reel-a-pilates-at-seven",
+  "frames": [
+   {"kicker": "WEDNESDAY, 6AM", "title": "Pilates at 7. Awake since 1.", "body": ""},
+   {"kicker": "THE NIGHT", "title": "Long. Choppy. Noted, not judged.", "body": ""},
+   {"kicker": "FATIGUE", "title": "High.", "body": ""},
+   {"kicker": "WILLING TO MOVE?", "title": "A little. Gently.", "body": ""},
+   {"kicker": "THE CHOICE", "title": "Go. Take the easier options. Leave at half time if needed.", "body": ""},
+   {"kicker": "THE CHECK-IN", "title": "Five minutes in, ask again.", "body": ""},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Guide + printable decision card", "body": "Link in bio"}
+  ]
+ },
+ "carousel": {
+  "slug": "post-a-what-the-check-isnt",
+  "kicker": "CLEARING IT UP",
+  "slides": [
+   {"title": "What the Morning Capacity Check isn't", "body": "So you know what to expect."},
+   {"kicker": "IT ISN'T", "title": "A test you pass or fail", "body": "Every honest answer is a good answer."},
+   {"kicker": "IT ISN'T", "title": "A way out of moving", "body": "Two of the three choices involve movement."},
+   {"kicker": "IT ISN'T", "title": "A fix for your sleep", "body": "It helps you decide. It doesn't change the night."},
+   {"kicker": "IT ISN'T", "title": "Medical advice", "body": "Talk to your GP about symptoms."},
+   {"kicker": "IT IS", "title": "Two minutes and one calm choice", "body": "Modified plan, gentle movement or rest."},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "The full method is in our guide", "body": "With a printable decision card.\n\nLink in bio."}
+  ]
+ },
+ "story": {
+  "slug": "good-morning-imperfect-night",
+  "kicker": "WEDNESDAY",
+  "title": "A rough night can still lead to a good morning.",
+  "body": "What would make tomorrow morning easier?"
+ }
+}

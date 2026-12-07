@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-08",
+ "reel": {
+  "slug": "reel-a-school-run-at-eight",
+  "frames": [
+   {"kicker": "TUESDAY, 7AM", "title": "School run at 8:15. Awake since 3.", "body": ""},
+   {"kicker": "THE PLAN", "title": "Gym straight after drop-off.", "body": ""},
+   {"kicker": "THE NIGHT", "title": "Broken. Write it down. No verdict.", "body": ""},
+   {"kicker": "THE QUESTION", "title": "How much usable energy is here?", "body": ""},
+   {"kicker": "SOME", "title": "Walk home the long way. Stop at the park gate.", "body": ""},
+   {"kicker": "NONE", "title": "Straight home. Rest is the plan.", "body": ""},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Guide + printable decision card", "body": "Link in bio"}
+  ]
+ },
+ "carousel": {
+  "slug": "post-a-packed-diary",
+  "kicker": "A FULL DAY AHEAD",
+  "slides": [
+   {"title": "Packed diary after a broken night?", "body": "Movement can fit between things."},
+   {"kicker": "IDEA 1", "title": "Take one call on foot", "body": "Phone in your pocket. Ten minutes outside."},
+   {"kicker": "IDEA 2", "title": "Stairs, once, slowly", "body": "Not a challenge. Just a change of pace."},
+   {"kicker": "IDEA 3", "title": "Stretch while the kettle boils", "body": "Calves, shoulders, neck. Three minutes."},
+   {"kicker": "IDEA 4", "title": "Get off a stop early", "body": "Or park at the far end."},
+   {"kicker": "IDEA 5", "title": "Stand for the last meeting", "body": "Shift your weight. Roll your shoulders."},
+   {"kicker": "THE MORNING CAPACITY CHECK", "title": "Choose it in the morning", "body": "Gentle movement is a real option.\n\nLink in bio."}
+  ]
+ },
+ "story": {
+  "slug": "tired-is-a-reading",
+  "kicker": "TUESDAY",
+  "title": "Tired is a reading, not a rule.",
+  "body": "What's your reading this morning?"
+ }
+}
